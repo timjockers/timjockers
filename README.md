@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi there 👋
+
+## 📢 Latest Updates
+* **Oct 2026:** 🚀 **tAqua Automated Irrigation System reaches v1.0!** 
+  The first stable releases for both components are now live:
+  * [tAqua_Daemon v1.0](https://github.com/timjockers/tAqua_Daemon/releases/tag/v1.0) – Hardware control & core irrigation logic.
+  * [tAqua_Web v1.0](https://github.com/timjockers/tAqua_Web/releases/tag/v1.0) – Complete web interface configuration.
 
 <!--
 **timjockers/timjockers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
