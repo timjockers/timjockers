@@ -1,6 +1,9 @@
 # Hi there 👋
 
 ## 📢 Latest Updates
+* **Nov 2026:** 📚 **tBookFold:**
+  A simple tool to convert an image to a book fold pattern.
+  The project is available at [github.com/timjockers/tBookFold](https://github.com/timjockers/tBookFold/).
 * **Oct 2026:** 🎉 **Homepage:**
   My homepage is available at [timjockers.github.io](https://timjockers.github.io/).
 * **Oct 2026:** 🚀 **tAqua Automated Irrigation System reaches v1.0!** 
