@@ -1,6 +1,10 @@
 # Hi there 👋
 
 ## 📢 Latest Updates
+* **Dec 2026:** 🧩 **tAqua Automated Irrigation System v1.1 – First Feature-Complete Release.**
+  Both components are now feature-complete with the latest releases:
+  * [tAqua_Daemon v1.1](https://github.com/timjockers/tAqua_Daemon/releases/tag/v1.1) – Hardware control & core irrigation logic.
+  * [tAqua_Web v1.1](https://github.com/timjockers/tAqua_Web/releases/tag/v1.1) – Complete web interface configuration.
 * **Nov 2026:** 📚 **tBookFold:**
   A simple tool to convert an image to a book fold pattern.
   The project is available at [github.com/timjockers/tBookFold](https://github.com/timjockers/tBookFold/).
