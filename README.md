@@ -1,4 +1,6 @@
 # 📢 Latest Updates
+* **Dec 2026:** 📖 **tBookStand:**
+  3D-Print a matching book stand on Makerworld: [makerworld.com/en/models/3882706-tbookstand](https://makerworld.com/en/models/3882706-tbookstand)
 * **Dec 2026:** 📚 **tBookFold Web App:**
   Book folding redefined: Create your book-folding patterns directly in your browser.
   [Start now! timjockers.github.io/tBookFold](https://timjockers.github.io/tBookFold/)
