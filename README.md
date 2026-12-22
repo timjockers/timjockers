@@ -1,4 +1,7 @@
 # 📢 Latest Updates
+* **Dec 2026:** 📚 **tBookFold Web App:**
+  Book folding redefined: Create your book-folding patterns directly in your browser.
+  [Start now! timjockers.github.io/tBookFold](https://timjockers.github.io/tBookFold/)
 * **Dec 2026:** 🧩 **tAqua Automated Irrigation System v1.1 – First Feature-Complete Release.**
   Both components are now feature-complete with the latest releases:
   * [tAqua_Daemon v1.1](https://github.com/timjockers/tAqua_Daemon/releases/tag/v1.1) – Hardware control & core irrigation logic.
