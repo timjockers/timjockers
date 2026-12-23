@@ -18,8 +18,9 @@
   The first stable releases for both components are now live:
   * [tAqua_Daemon v1.0](https://github.com/timjockers/tAqua_Daemon/releases/tag/v1.0) – Hardware control & core irrigation logic.
   * [tAqua_Web v1.0](https://github.com/timjockers/tAqua_Web/releases/tag/v1.0) – Complete web interface configuration.
-
-
+-->
+[**→ View all**](https://github.com/timjockers/timjockers/blob/main/ALL.md)
+<!--
 **timjockers/timjockers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
